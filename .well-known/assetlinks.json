@@ -1,1 +1,8 @@
-
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "io.github.teddythebear86.twa",
+    "sha256_cert_fingerprints": ["66:93:46:48:6F:C3:AC:E7:D6:10:90:5B:6C:7E:08:60:44:84:5B:74:B4:42:A3:5A:5C:C8:B1:A5:A7:D4:D4:C3"]
+  }
+}]
